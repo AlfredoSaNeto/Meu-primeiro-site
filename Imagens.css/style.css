@@ -1,0 +1,93 @@
+/* Estilos globais */
+* body {
+    font-family: Arial, sans-serif;
+    color: #333;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+}
+
+/* Cabeçalho */
+header {
+    color: #0d248b;
+    padding: 20px;
+    text-align: center;
+}
+
+/* Conteúdo principal */
+main {
+    padding: 20px;
+}
+
+h2 {
+    color: #0d248b;
+    text-align: center;
+    margin-top: 10px;
+    margin-bottom: 20px;
+}
+
+
+/* linguagens*/
+
+.Linguagens_que_conheço {
+    display: flex;
+    justify-content: space-between;
+    list-style: none;
+}
+
+/*Cards*/
+
+.cards_projeto {
+    display: flex;
+    justify-content: center;
+    gap: 200px;
+}
+
+
+/*contatos*/
+
+.contatos {
+    text-align: center;     
+    margin-top: 20px;         
+}
+
+.contatos ul {
+    list-style: none;       
+    padding: 0;              
+    margin: 10px 0 0 0;     
+}
+
+.contatos ul li {
+    margin: 5px 0;           
+}
+
+.contatos ul li a {
+    text-decoration: none;  
+    color: #0d248b;          
+    font-weight: bold;
+}
+
+.contatos ul li a:hover {
+    text-decoration: underline; 
+}
+
+/* Rodapé */
+footer {
+    background: #3b3b3b;
+    color: #fff;
+    text-align: center;
+    padding: 10px;
+    margin-top: 10px;
+    text-decoration: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center
+}
+
+.links_redes_sociais {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    list-style: none;
+    gap: 10px;
+}

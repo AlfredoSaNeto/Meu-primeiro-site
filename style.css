@@ -1,0 +1,144 @@
+* body {
+    font-family: Arial, sans-serif;
+    color: #333;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+}
+
+/*cabeçalho*/
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: aquamarine;
+    padding: 1%;
+    margin: 0% 0%;
+}
+
+/*Menu*/
+
+#menu {
+    text-align: center;
+}
+
+nav#menu ul {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+nav#menu li {
+    display: flex;
+    text-align: center;
+    display: inline-block;
+    padding: 10px;
+}
+
+nav#menu a {
+    text-decoration: none;
+    color: #333;
+}
+
+nav#menu a:hover {
+    color: black;
+}
+
+/*sobre mim*/
+
+#sobre_mim {
+    padding: 10px;
+}
+
+/*Linguagens que conheço*/
+
+#linguagens {
+    display: flex;
+    gap: 100px;
+}
+
+#linguagens h2 {
+    padding: 10px;
+}
+
+.linguagem {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    margin-top: 10%;
+}
+
+.linguagem img {
+    height: 100px;
+    width: 100px;
+}
+
+/*Projetos*/
+
+#projetos h2 {
+    padding: 10px;
+}
+
+.cards {
+    gap: 20px;
+    padding: 2px 16px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 3%;
+}
+
+.cards img {
+    height: 150px;
+    width: 150px;
+    border-bottom: 1px solid #ccc;
+}
+
+.cards h4 {
+    padding: 5px;
+}
+
+.card {
+    display: inline-block;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    transition: 0.3s;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    overflow: hidden;
+}
+
+
+.card:hover {
+    box-shadow: 0 8px 16px 0 rgba(0, 0, 0, 0.2);
+}
+
+/*Contatos*/
+
+#contatos h2 {
+    padding: 10px;
+    display: flex;
+}
+
+#contatos ul {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+/*footer*/
+
+footer {
+    text-align: center;
+    background-color: aquamarine;
+    margin: 0;
+    padding: 1px;
+}
